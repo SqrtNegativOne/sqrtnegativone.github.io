@@ -2920,5 +2920,22 @@
     "publisher": "Recurring Dream, Outersloth, indienova",
     "hidden": false,
     "uncertain": false
+  },
+  {
+    "id": "of_the_world",
+    "type": "movie",
+    "rating": 5,
+    "status": "wishlist",
+    "added_at": "2026-12-13",
+    "title": "Of The World",
+    "tagline": "",
+    "description": "",
+    "notes": "",
+    "poster_image": "movie_of_the_world",
+    "tags": [],
+    "author": "Temmie Chang",
+    "publisher": "",
+    "hidden": false,
+    "uncertain": false
   }
 ]
