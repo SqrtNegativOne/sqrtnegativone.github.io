@@ -131,6 +131,19 @@ export const navItems: NavItem[] = [
     navActiveBorder: 'border-indigo-500/20'
   },
   {
+    href: '/microblog',
+    label: 'Microblog',
+    description: 'View your Bluesky posts & reposts (no algo) and publish new posts.',
+    path: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h6m-8 8l4-4h10a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v14z"></path>',
+    bgGradient: 'from-sky-500/5',
+    iconBg: 'bg-sky-500/10',
+    iconColor: 'text-sky-400',
+    borderHover: 'hover:border-sky-500/50',
+    navActiveBg: 'bg-sky-500/10',
+    navActiveText: 'text-sky-400',
+    navActiveBorder: 'border-sky-500/20'
+  },
+  {
     href: '/messages',
     label: 'Messages',
     description: 'Read and moderate contact form submissions.',

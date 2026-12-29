@@ -57,3 +57,8 @@ All commands should be run using `bun`.
 - Schema lives in `site/migrations/`; see the root `AGENTS.md` for the D1 binding and migration commands.
 - **Reply details**: senders can pick a channel (`email`, `whatsapp`, `phone`, `sms`, `discord`, `linkedin`, `steam` — see `shared/data/contactMethods.ts`) and leave a handle. `listMessages` selects `*` so the page still works before `0002_add_contact_details.sql` is applied remotely, and `MessageCard` renders a rose chip with the method icon, a link when the handle is linkable, and the raw handle otherwise.
 
+## Microblog (Bluesky)
+- The `/microblog` route is a minimal, chronological (no-algorithm) Bluesky client built on `@atproto/api` (`$lib/bluesky.ts`).
+- Credentials (`{ "handle": "sqrt.fyi", "app_password": "...", "service": "https://bsky.social" }`) live in the gitignored `admin/data/bluesky.json` and can be edited from the page's header toggle. Reading the author feed works unauthenticated via `public.api.bsky.app` even before credentials are saved; publishing and deleting posts require an App Password.
+- The composer auto-detects links, `@mentions`, and `#hashtags` via `RichText.detectFacets()`, supports up to 4 image attachments (file picker, drag-and-drop, or clipboard paste) with per-image alt text, and automatically downscales/compresses images over ~950 KB to fit Bluesky's 1 MB blob limit.
+

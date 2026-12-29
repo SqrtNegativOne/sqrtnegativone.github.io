@@ -29,6 +29,7 @@
 		"vite": "^8.2.2"
 	},
 	"dependencies": {
+		"@atproto/api": "^0.34.3",
 		"@tauri-apps/api": "^2.12.4",
 		"markdown-it": "^15.0.1",
 		"neverthrow": "^8.2.0"
